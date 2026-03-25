@@ -1,0 +1,111 @@
+.container{
+    max-width: 400px;
+    width : 90%;
+    margin: 120px auto 80px auto;
+    text-align: center;
+    border: 3px #ccd5ae solid;
+    border-radius: 10px;
+    box-shadow: 5px 10px 18px #888888;
+    padding : 15px;
+    background-color: #e9edc9; 
+    
+}
+
+body{
+    background-color:#faedcd;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+   
+}
+header {
+    text-align: center;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: #faedcd 0px 2px 5px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+    background-color :#faedcd;
+    border: 2px solid#ccd5ae;
+    border-radius: 5px;
+    box-shadow: 2px 4px 6px #888888;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover{
+    background-color: #e9edc9;
+}
+#input-box{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px #888888;
+}
+
+#result{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px #888888;
+    font-weight: bold;
+}
+#foot{
+    font-size: 0.8rem;
+    color: #555555;
+    /* margin-bottom: 50px; */
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    text-align: center;
+    background-color: #faedcd;
+    /* padding: 5px; */
+    font-weight: bolder;
+    font-size: larger;
+    
+
+}
+.footer{
+    text-align: center;
+    background-color: #e8e8af;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px #888888;
+    font-family: Arial, Helvetica, sans-serif;}
+    
+    @media screen and (max-width: 768px) {
+    .container {
+        margin: 100px auto 70px auto; /* keep space for header/footer */
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+    header h3 {
+        font-size: 0.9rem;
+    }
+
+    .footer h1 {
+        font-size: 1.2rem;
+    }
+    .footer p {
+        font-size: 0.8rem;
+    }
+
+    button {
+        font-size: 16px;
+    }
+    input {
+        width: 100%; /* makes inputs scale */
+        font-size: 16px; /* avoids zoom issue */
+    }
+}
